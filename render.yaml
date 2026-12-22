@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: banregio-cancelacion
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: MONGO_URI
+        sync: false
